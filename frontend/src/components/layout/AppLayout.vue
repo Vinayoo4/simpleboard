@@ -4,9 +4,11 @@
       <div class="logo" @click="$router.push('/')">#Hashtager</div>
       <nav v-if="authStore.user" class="nav">
         <span class="username">@{{ authStore.user.username }}</span>
+        <router-link to="/settings" class="link">Settings</router-link>
         <button @click="logout" class="btn btn-sm">Logout</button>
       </nav>
       <nav v-else class="nav">
+        <router-link to="/settings" class="link">Settings</router-link>
         <router-link to="/login" class="link">Login</router-link>
         <router-link to="/register" class="link">Register</router-link>
       </nav>
